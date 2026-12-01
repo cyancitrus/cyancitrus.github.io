@@ -1,5 +1,14 @@
 [
   {
+    "id": "694564bc-ee32-4f5a-9e41-53cdabdd5b82",
+    "title": "whk",
+    "category": "其他",
+    "body": "## 物理\n### 1.1\n热量符号 Q，单位 J。\n比热容符号 c，单位 $J/(kg \\cdot {^{\\circ}C})$。  \n温度符号 t，单位 $^{\\circ}C$。  \n有 $Q = cm \\Delta t$。  \n水的比热容是 $4.2\\times 10^3 J/(kg \\times {^{\\circ}C})$。  \n色拉油的比热容是 $1.97\\times 10^3 J/(kg \\times {^{\\circ}C})$。   \n沙子的比热容是 $0.92\\times 10^3 J/(kg \\times {^{\\circ}C})$。\n\n### 2.2\n电池的长线是正极、短线是负极。\n### 3.3\n$R=\\rho \\frac{L}{S}$  \n$L$ 是导线长度，$S$ 是横截面积，$\\rho$ 是电阻率  \n同种材料、温度不变时，$R$ 与 $L$ 成正比，与 $S$ 成反比。\n\n### 4.2\n欧姆定律  \n$I=\\frac{U}{R}$  \n\n哎呀剩下的懒得说到哪节了。  \n\n串联 $I$ 相同、并联 $U$ 相同\n\n串联时：  \n$$\nR = R_1+R_2  \\\\\n\\frac{R_1}{R_2}=\\frac{U_1}{U_2}  \n$$\n并联时：  \n$$\n\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2} \\\\\n\\frac{R_1}{R_2}=\\frac{I_2}{I_1}\n$$  \n电流做了多少功，用电器就消耗了多少电能\n$$\nW=UIt\n$$\n功率 $P$ 单位 $W$\n$$\nP=\\frac{W}{t}=UI=\\frac{U^2}{R}=I^2R\n$$\n焦耳定律  \n$$\nQ=I^2Rt\n$$\n$1\\text{ 度}=1\\,\\mathrm{kW\\cdot h}=3.6\\times10^6\\,\\mathrm J$\n\n安培定则：\n右手握住螺线圈，四指的方向要与电流方向相同，此时拇指所指的一端就是 N 极。\n\n右手定则\n1. 手心朝向磁感线来的方向，让磁感线穿入手心。\n2. 拇指和四指成直角，拇指指向导体的运动方向。\n3. 四指所指的方向，就是闭合回路中导体棒内的感应电流方向。",
+    "pinned": false,
+    "publishedAt": "2026-11-30T03:10:23.112Z",
+    "updatedAt": "2026-12-01T13:04:53.683Z"
+  },
+  {
     "id": "2af49ae5-5716-49d8-bebf-38d9c36ebf63",
     "title": "青柑下",
     "category": "其他",
